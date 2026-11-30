@@ -1,0 +1,13 @@
+{
+  "package": "The FreeType Project",
+  "version": "v3.5.9",
+  "buildId": "e0b9b33a",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
